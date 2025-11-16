@@ -1,0 +1,21 @@
+# Model and large files
+disease_model.pkl
+features_columns.pkl
+__pycache__/
+*.pyc
+
+# Dataset (if large or contains sensitive info)
+disease_diagnosis.csv
+
+# Input and output
+input.csv
+predictions.csv
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
